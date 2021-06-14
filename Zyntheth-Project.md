@@ -18,6 +18,7 @@ The hardware consists of 5 different pcb's:
  * The Interface board, has an Teensy 4.1 with ethernet interface added. This board takes care of all signals in and out from the Zyntheth  (apart from the audio signals). It will also take care of arpeggio note generation.
  * Encoder board, a board with 5 rotary encoder and a button fitted to it. It has a SPI interface connection to the UI board.
 
+![System Design](https://github.com/sperly/Zyntheth/blob/master/Graphics/Zyntheth.png)
 
 ## Schematics
 * [Audio Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/AudioBoard/Schematic_Audio.pdf)
