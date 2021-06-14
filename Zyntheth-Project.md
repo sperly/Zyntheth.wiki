@@ -21,6 +21,10 @@ The hardware consists of 4 different pcb's:
 
 ## Schematics
 * [Audio Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/AudioBoard/Schematic_Audio.pdf)
+* [MIDI Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/MidiBoard/Schematic_MidiBoard.pdf)
+* [UI Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/UIBoard/Schematic_UIBoard.pdf)
+* [Power Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/PowerBoard/Schematic_Power.pdf)
+* [Encoder Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/EncoderBoard/Schematic_EncoderBoard.pdf)
 
 
 ##  Todo:
