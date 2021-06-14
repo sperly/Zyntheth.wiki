@@ -19,6 +19,9 @@ The hardware consists of 4 different pcb's:
  * Encoder board, a board with 5 rotary encoder and a button fitted to it. It has a SPI interface connection to the UI board.
 
 
+## Schematics
+* [Audio Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/AudioBoard/Schematic_Audio.pdf)
+
 
 ##  Todo:
 * Add USB audio interface to Audio board or audio transport to Interface board.
