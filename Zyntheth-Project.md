@@ -27,5 +27,9 @@ The hardware consists of 4 different pcb's:
 * [Encoder Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/EncoderBoard/Schematic_EncoderBoard.pdf)
 
 
+## Models
+* [Audio Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/AudioBoard/PCB_Zyntheth-Audio.stl)
+* [Midi Board](https://github.com/sperly/Zyntheth/blob/master/Hardware/MidiBoard/PCB_Zyntheth-Midi-teensy.stl)
+
 ##  Todo:
 * Add USB audio interface to Audio board or audio transport to Interface board.
