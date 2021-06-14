@@ -10,7 +10,7 @@ It is powered by a regular micro-USB phone charger (500mA is enough)
 
 The user interface is a 3.5 inch touch LCD and 5 rotary encoders.
 
-The hardware consists of 4 different pcb's:
+The hardware consists of 5 different pcb's:
  * The power board, takes the power from the micro-USB and converts it to 3.3v for other modules to run on.
  * The UI board, has the display and a connection for 1 encoder board with 5 encoders. 
    It also has a Teensy 4.1 micro controller with 8Mb extra flash for graphics.
